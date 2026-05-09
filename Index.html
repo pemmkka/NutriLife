@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriLife - Premium Nutrition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="loader" class="loader-overlay">
+        <div class="loader-content">
+            <div class="visual-container">
+                <div class="orbit-spinner"></div>
+                <div class="core-vessel">
+                    <div class="liquid-fill"></div>
+                </div>
+                <div class="floating-nutrients">
+                    <span class="dot d1"></span>
+                    <span class="dot d2"></span>
+                    <span class="dot d3"></span>
+                </div>
+            </div>
+
+            <div class="loader-info">
+                <h2 class="loading-title">Nutri<span>Life</span></h2>
+                <div class="progress-track">
+                    <div class="progress-thumb"></div>
+                </div>
+                <p class="loading-msg">Menganalisis nutrisi harianmu...</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="theme-control">
+        <input type="checkbox" id="theme-toggle" hidden />
+        <label for="theme-toggle" class="theme-btn">
+            <span class="theme-icon">☀️</span>
+        </label>
+    </div>
+
+    <main id="app" class="app-wrapper hidden">
+        <div class="glass-card">
+            <div class="header">
+                <h1 id="title">Nutri<span>Life</span></h1>
+                <p id="subtitle">Awali langkah sehatmu hari ini</p>
+            </div>
+
+            <div class="forms-container">
+                <form id="login-form" class="auth-form active">
+                    <div class="input-box">
+                        <input type="email" required placeholder=" ">
+                        <label>Email Anda</label>
+                    </div>
+                    <div class="input-box">
+                        <input type="password" required placeholder=" ">
+                        <label>Kata Sandi</label>
+                    </div>
+                    <button type="submit" class="btn btn-main">Masuk Sekarang</button>
+                    <button type="button" class="btn btn-link" onclick="swapForm('forgot')">Lupa Password?</button>
+                </form>
+
+                <form id="register-form" class="auth-form">
+                    <div class="input-box">
+                        <input type="text" required placeholder=" ">
+                        <label>Nama Lengkap</label>
+                    </div>
+                    <div class="input-box">
+                        <input type="email" required placeholder=" ">
+                        <label>Email Baru</label>
+                    </div>
+                    <div class="input-box">
+                        <input type="password" required placeholder=" ">
+                        <label>Buat Sandi</label>
+                    </div>
+                    <button type="submit" class="btn btn-alt">Daftar Akun</button>
+                </form>
+
+                <form id="forgot-form" class="auth-form">
+                    <p class="desc">Instruksi reset akan dikirimkan ke email Anda.</p>
+                    <div class="input-box">
+                        <input type="email" required placeholder=" ">
+                        <label>Email Terdaftar</label>
+                    </div>
+                    <button type="submit" class="btn btn-main">Kirim Link Reset</button>
+                </form>
+            </div>
+
+            <footer class="footer">
+                <p id="footer-text">Belum punya akun? <a href="javascript:void(0)" onclick="swapForm('register')">Daftar</a></p>
+            </footer>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
